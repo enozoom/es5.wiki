@@ -52,9 +52,6 @@ final class Cls extends ControllerAbstract
 方法：关闭数据库当前连接
 
 
-***
-
-
 ## \ES\Core\Controller\HtmlController
 
 带有视图功能的控制器，在$this->load->view()进一步对数据装载进行处理，其子类除可继承ControllerAbstract的公开属性方法外，可使用以下属性方法：
@@ -74,9 +71,6 @@ public $viewport;
 
 **protected function view(array $data=[],bool $hf=TRUE,string $layout_dir='')**  
 方法：进一步对视图方法进行封装，载入前会自动调用__data__()。
-
-
-***
 
 
 ## \ES\Core\Controller\DataController
