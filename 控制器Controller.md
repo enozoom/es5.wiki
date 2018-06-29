@@ -1,6 +1,6 @@
 ES提供了两个控制器基类（`DataController`,`HtmlController`）和一个控制器抽象类（`ControllerAbstract`）。  
 
-##\ES\Core\Controller\ControllerAbstract##
+## \ES\Core\Controller\ControllerAbstract
 
 `\ES\Core\Controller\ControllerAbstract`所有控制器的根控制器，作为抽象类，其子类可以使用以下属性和方法：  
 
@@ -55,7 +55,7 @@ final class Cls extends ControllerAbstract
 ***
 
 
-##\ES\Core\Controller\HtmlController##
+## \ES\Core\Controller\HtmlController
 
 带有视图功能的控制器，在$this->load->view()进一步对数据装载进行处理，其子类除可继承ControllerAbstract的公开属性方法外，可使用以下属性方法：
 
@@ -79,7 +79,7 @@ public $viewport;
 ***
 
 
-##\ES\Core\Controller\DataController##
+## \ES\Core\Controller\DataController
 很多时候，我不需要视图，比如，仅仅需要写个数据接口，其子类除ControllerAbstract的公开属性方法外，可使用以下方法：
 
 **protected function render($str='',$type='html',$httpCache=24)**  
